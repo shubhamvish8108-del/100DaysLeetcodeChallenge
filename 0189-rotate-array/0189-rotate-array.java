@@ -7,8 +7,8 @@ class Solution {
         nums[start] = nums[end];
         nums[end] = temp;
 
-        start = start + 1;
-        end = end - 1;
+        start++;
+        end--;
         }
     }
 
